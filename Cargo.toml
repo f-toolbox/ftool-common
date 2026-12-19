@@ -1,0 +1,17 @@
+[package]
+name = "ftool-common"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Shared size and time filter parsing for f-toolbox CLI tools"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/f-toolbox/ftool-common"
+keywords = ["cli", "filter", "size", "time", "parsing"]
+categories = ["command-line-utilities", "parsing"]
+
+[dependencies]
+libc = "0.2.191"
+
+[dev-dependencies]
+proptest = "1"
